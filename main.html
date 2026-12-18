@@ -1,73 +1,60 @@
+
 <!DOCTYPE html>
-
-<html>
-
+<html lang="en">
 <head>
-	<link rel="stylesheet" href="styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Application Form</title>
 </head>
-
 <body>
-	<form method="post">
 
-		<label for="name">Name</label>
-		<input type="text" id="name" required>
+    <h1>Job Application Form</h1>
 
-		<br><br>
+    <form method="post">
 
-		<label for="email">Email</label>
-		<input type="email" id="email" required>
+        <label for="name">Name:</label>
+        <input type="text" id="name" required>
+        <br><br>
 
-		<br><br>
+        <label for="email">Email:</label>
+        <input type="email" id="email" required>
+        <br><br>
 
-		<label for="gender_m">Male</label>
-		<input type="radio" id="gender_m" name="gender" required>
+        <label>Gender:</label>
+        <input type="radio" id="male" name="gender" value="Male" required>
+        <label for="male">Male</label>
 
-		<br><br>
+        <input type="radio" id="female" name="gender" value="Female">
+        <label for="female">Female</label>
+        <br><br>
 
-		<label for="gender_f">FeMale</label>
-		<input type="radio" id="gender_f" name="gender" required>
+        <label for="laptop">Laptop Brands:</label>
+        <select id="laptop">
+            <option>Apple</option>
+            <option>Asus</option>
+            <option>HP</option>
+        </select>
+        <br><br>
 
-		<br><br>
+        <label for="age">Age:</label>
+        <input type="number" id="age" required>
+        <br><br>
 
-		<label for="laptop">Laptop Brands</label>
-		<select id="laptop">
-			<option value="" disabled selected>Select</option>
-			<option>Apple</option>
-			<option>Asus</option>
-			<option>HP</option>
-		</select>	
-
-		<br><br>
-
-
-		<label for="age">Age</label>
-		<input type="number" id="age" required>
-
-		<br><br>
-
-        <label for="dob">Date of Birth</label>
+        <label for="dob">Date of Birth:</label>
         <input type="date" id="dob" required>
-
         <br><br>
 
-        <label for="password">Password</label>
+        <label for="password">Password:</label>
         <input type="password" id="password" required>
-
         <br><br>
 
-        <label for="portfolio">Portfolio URL</label>
-		<input type="url" id="portfolio" name="portfolio" required>
-
+        <label for="portfolio">Portfolio URL:</label>
+        <input type="url" id="portfolio" required>
         <br><br>
 
         <button type="submit">Submit</button>
 
     </form>
 
-
-    <script type="text/javascript" src="./script.js">
-</script>
-
 </body>
-
 </html>
